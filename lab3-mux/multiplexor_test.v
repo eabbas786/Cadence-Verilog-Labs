@@ -28,7 +28,7 @@ module multiplexor_test;
       $display("mux_out should be %b", exp_out);
       $finish;
     end
-   else begin
+    else begin
       $display("At time %0d sel=%b in0=%b in1=%b, mux_out=%b",
                $time, sel, in0, in1, mux_out);
    end 
